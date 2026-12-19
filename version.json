@@ -1,6 +1,6 @@
 {
   "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/sharifahdhwi/mitchi/releases/download/mitchi-v1.1/MitChi-v1.1.apk",
-  "notes": "Added auto-saved draft for in-progress shifts."
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/sharifahdhwi/mitchi/releases/download/mitchi-v1.2/MitChi-v1.2.apk",
+  "notes": "Fixed input fields not retaining after closing and reopening app. Major improvements to UI."
 }
