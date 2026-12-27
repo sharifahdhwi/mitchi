@@ -1,6 +1,6 @@
 {
   "versionCode": 2,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/sharifahdhwi/mitchi/releases/download/mitchi-v1.2/MitChi-v1.2.apk",
-  "notes": "Fixed input fields not retaining after closing and reopening app. Major improvements to UI."
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/sharifahdhwi/mitchi/releases/download/mitchi-v1.3/MitChi-v1.3.apk",
+  "notes": "Minor bug fixes and UI changes."
 }
